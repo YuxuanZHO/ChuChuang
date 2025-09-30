@@ -1,6 +1,6 @@
 <template>
     <div>
-        <h1>这是首页</h1>
+        <h1>主页面栏</h1>
     </div>
 </template>
 
@@ -12,3 +12,9 @@ export default {
 
 <style>
 </style>
+<style scoped>
+h1 {
+    text-align: center;
+}
+</style>
+ 
